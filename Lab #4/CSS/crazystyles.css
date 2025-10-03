@@ -1,0 +1,60 @@
+/* I don't know why, but sometimes when I change the dimensions on the emulator, the page breaks, but if I just click on the links then it works. I think it is a problem with the way the emulator is reading the files */
+
+html, body {
+	height: 100%;
+	width: 100%;
+}
+/* Display HTML5 structural elements as blocks */
+footer, header, section, nav {
+	display: block;
+}
+/* The Nav elements are for the menu */
+nav {
+		width: 415px;
+		float: left;
+		margin-right: 10px;
+		margin-top: -35px
+}
+nav ul {
+	background-color: rgb(255,175,0);
+	line-height: 8em;
+	list-style-type: none;
+	padding-left: 0px;
+	text-indent: 5px;
+	border-radius: 5px;
+}
+nav ul li:hover {
+	background-color: rgb(0,0,0);
+	border-radius: 5px;
+}
+nav ul li a {
+	color: rgb(0,0,255);
+	font-weight: bold;
+	text-decoration: none;
+}
+
+/* Style for the h2 inside the section */
+section h2 {
+	font-family: Corbel, serif; max-width: 1000px;
+	color: rgb(0,0,169);
+}
+
+/* Style for the home page title*/
+header h1 {
+	text-align: center;
+	letter-spacing: 5px;
+	text-shadow: 1px 1px 1px rgb(255,140,0);
+	font-family: "Times New Roman";
+	margin: -5px -5px 20px -10px;
+	background-image: linear-gradient (rgb(55,155,255),rgb(60,144,255));
+}
+
+footer {
+	text-align: center;
+	font-size: 1em;
+	font-family: "Times New Roman";
+	background-color: rgb(255,215,0);
+	margin: 10px -10px 20px -10px;
+}
+
+	

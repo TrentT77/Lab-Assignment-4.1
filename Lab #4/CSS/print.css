@@ -1,0 +1,13 @@
+nav {
+	display: none;
+}
+
+@media print, screen and (min-width: 480px) {
+	.menu-burger, .menu-chkbx, .hamburger {
+		
+		display: none;
+		}
+	}
+header, section {
+	text-align: center;
+}

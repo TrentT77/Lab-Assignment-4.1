@@ -1,0 +1,146 @@
+header {
+	margin: -10px 0px 0px -10px;
+	padding-left: 5px;
+	display: grid;
+	grid-template-areas:
+		"hamburger	title	title"
+		"nav	nav	nav";
+}
+section table {
+	border: 1px solid black;
+	text-align: center;
+	margin-left: auto;
+	margin-right: auto;
+	width: 100px;
+	height: 70px
+}
+section table td, th {
+	border: 1px solid rgb(175,175,175);
+}
+section table tr:nth-child(even) {
+	background-color: rgb(240,248,255);
+}
+section table col.price {
+	background-color: rgb(255,255,224);
+}
+section table tr:hover {
+	background-color: rgb(176,224,230);
+}
+
+nav {
+		width: 279px;
+		float: left;
+		margin-right: 10px;
+		margin-top: -35px
+}
+nav ul {
+	background-color: rgb(255,175,0);
+	line-height:8em;
+	list-style-type: none;
+	padding-left: 0px;
+	text-indent: 5px;
+	border-radius: 5px;
+}
+nav ul li:hover {
+	background-color: rgb(0,0,0);
+	border-radius: 5px;
+}
+nav ul li a {
+	color: rgb(0,0,255);
+	font-weight: bold;
+	text-decoration: none;
+}
+.menu-chkbx {
+	display: none;
+}
+
+.menu-burger {
+	grid-area: hamburger;
+	padding: 20px 10px 20px 0;
+	position: relative;
+	visbility: visible;
+}
+
+.hamburger {
+	display: block;
+	height: 2px;
+	width: 20px;
+	position: relative;
+	background: rgb(0,0,0);
+}
+
+.hamburger:before {
+	top: 5px;
+}
+.hamburger:after {
+	top: -5px;
+}
+.hamburger:before, .hamburger:after {
+	background: rgb(0,0,0);
+	display: block;
+	width: 100%;
+	height: 100%;
+	content: '';
+	position: absolute;
+}
+
+.menu-chkbx:checked ~ .menu-burger .hamburger {
+	background: transparent;
+}
+
+.menu-chkbx:checked ~ .menu-burger .hamburger:before {
+	transform: rotate(-45deg);
+}
+.menu-chkbx:checked ~ .menu-burger .hamburger:after {
+	transform: rotate(45deg);
+}
+
+.menu-chkbx:checked ~ .menu-burger .hamburger:before,
+.menu-chkbx:checked ~ .menu-burger .hamburger:after {
+	top: 0;
+}
+
+.menu {
+	grid-area: nav;
+	display: flex;
+	flex-direction: column;
+	max-height: 0;
+	overflow: hidden;
+	margin: 0;
+	padding: 0;
+}
+
+.menu-chkbx:checked ~ .menu {
+	max-height: 950px;
+	position: absolute;
+	margin-top: 62px;
+	z-index: 1;
+	border-radius: 5px;
+	background-color: rgb(220,220,220);
+}
+/* I know you can't read the text in the image on the front page now. I think that if I actually run into this problem, I would either use a different picture or move that text elsewhere. */
+section img#mainpageimage {
+	width: 279px;
+	height: 400px;
+}
+/* This is for styling images */
+.img_border {
+	padding: 5px;
+	margin: -20px;
+	border-style: solid;
+	border-color: rgb(175,175,175) rgb(200,200,200);
+	background-color: black;
+	border-radius: 20px;
+}
+#woohoovideo {
+	width: 100%;
+	height: auto;
+	object-fit: cover;
+}
+
+/* I couldn't figure out how to make the form responsive. I also think it looks fine on all the emulators, so I'm just going to leave it. */
+
+fieldset {
+	width: 100%;
+	height: auto;
+}

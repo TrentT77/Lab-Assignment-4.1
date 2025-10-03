@@ -1,0 +1,11 @@
+/* I figured out all the printing things other than the image. It didn't say anything about images and printing in the textbook from what I remember though. */
+nav {
+	display: none;
+}
+
+@media print, screen and (min-width: 480px) {
+	.menu-burger, .menu-chkbx, .hamburger {
+		
+		display: none;
+		}
+	}
